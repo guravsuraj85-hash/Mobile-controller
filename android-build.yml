@@ -10,6 +10,9 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
+      - name: Extract Android projects
+        run: unzip -o DualMobileController-cloud-build.zip -d .
+        
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
